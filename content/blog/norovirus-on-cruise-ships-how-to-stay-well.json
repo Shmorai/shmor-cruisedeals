@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-30",
+  "updated": "2026-11-30",
+  "slug": "blog/norovirus-on-cruise-ships-how-to-stay-well",
+  "type": "post",
+  "title": "Norovirus on Cruise Ships: How to Stay Well on Board",
+  "description": "Norovirus on a cruise ship: what the CDC says about how it spreads, handwashing, what to do if you are sick and how to protect your holiday.",
+  "h1": "Norovirus on cruise ships: how to stay well on board",
+  "eyebrow": "Cruise health · Before you sail",
+  "intro": "Stomach bugs make cruise headlines every year, and it pays to know what to do before you sail. Here is what the US Centers for Disease Control and Prevention (CDC) says about how illnesses such as norovirus spread on ships, the habits that help, and what to do if you feel unwell, as of November 2026.",
+  "keywords": [
+    "norovirus on cruise ships",
+    "cruise ship norovirus",
+    "how to avoid norovirus on a cruise",
+    "cruise ship stomach bug",
+    "cruise sickness vomiting",
+    "cdc cruise ship illness",
+    "cruise ship outbreak what to do",
+    "cruise hand sanitizer norovirus",
+    "sick on a cruise",
+    "cruise ship medical centre"
+  ],
+  "cardText": "What the CDC says about stomach bugs at sea: how they spread, simple habits that help and what to do if you are ill.",
+  "sections": [
+    {
+      "h2": "Why stomach bugs spread quickly at sea",
+      "html": "<p>The CDC says gastrointestinal illnesses such as norovirus are <strong>very contagious</strong> and can spread quickly in closed and semi-enclosed spaces, which is how it describes a cruise ship. Thousands of people share dining rooms, lifts, pools and corridors, and passengers who board while ill can bring the virus to other passengers and crew.</p><p>The main symptoms the CDC points to are <strong>vomiting and diarrhoea</strong>. Seeing news about an outbreak does not mean cruising is unusually risky for every sailing, but it is a good reason to build a few habits into your trip. Our <a href=\"/blog/what-to-pack-for-a-cruise/\">cruise packing checklist</a> is a good place to add a few health basics.</p>"
+    },
+    {
+      "h2": "Wash your hands, and do not rely on sanitiser alone",
+      "html": "<p>The CDC’s advice for passengers is to wash your hands often, and not to rely on hand sanitiser alone. Soap and water matters most before eating and after using the toilet. Many ships place sanitiser stations at restaurant entrances, which is fine as an extra, but make the washbasin your habit, especially before buffets and after touching handrails, lift buttons and shared surfaces.</p><ul><li>Wash before every meal, snack and drink service.</li><li>Wash after the bathroom and after returning to the ship from a port.</li><li>Drink plenty of water and get enough rest, as the CDC suggests.</li></ul>"
+    },
+    {
+      "h2": "If someone near you is ill",
+      "html": "<p>The CDC’s guidance is simple: if you see someone vomiting or having diarrhoea, <strong>leave the area</strong>, and let crew know so they can clean and sanitise properly. Do not try to clean it up yourself. A bout of sickness in a restaurant or lounge is exactly the situation where crew need to know quickly.</p>"
+    },
+    {
+      "h2": "If you feel unwell on a cruise",
+      "html": "<p>Do not assume vomiting or diarrhoea is just seasickness or something you ate. The CDC says to <strong>tell the ship’s medical centre</strong> if you are sick so staff can evaluate your symptoms. If medical staff advise you to isolate in your cabin, follow that advice, because isolation is required for a short period for certain symptoms. Tell cruise staff about any vomiting or diarrhoea, including your own.</p><p>If you get sick after you return home, see a doctor and mention your recent cruise. Many lines charge for medical centre visits, so it is worth knowing what your <a href=\"/blog/cruise-travel-insurance-what-to-check/\">cruise travel insurance covers</a> before you sail, and keeping any receipts.</p>"
+    },
+    {
+      "h2": "Before you go: do not board if you are ill",
+      "html": "<p>Because passengers who board while ill can bring illness on board, the sensible approach is not to hide symptoms to avoid missing the ship. Check your cruise line’s health policy and what happens if you need to cancel, and compare flexible fares and cover when you book. If you are still choosing a ship, our <a href=\"/first-time-cruise-guide/\">first-time cruise guide</a> and <a href=\"/cruise-deals/\">cruise deals</a> page explain what to compare, including cancellation terms.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does hand sanitiser protect against norovirus on a cruise?",
+      "a": "The CDC advises washing your hands often with soap and water and not relying on hand sanitiser alone."
+    },
+    {
+      "q": "What should I do if I get vomiting or diarrhoea on a ship?",
+      "a": "Visit the ship’s medical centre so staff can evaluate you, follow any advice to isolate in your cabin, and tell staff so they can clean and sanitise properly, as the CDC recommends."
+    },
+    {
+      "q": "Is it just seasickness?",
+      "a": "You should not assume so. The CDC says to have vomiting or diarrhoea checked by the ship’s medical centre rather than assuming it is seasickness."
+    }
+  ],
+  "related": [
+    "first-time-cruise-guide"
+  ],
+  "sources": [
+    {
+      "title": "CDC: Cruise ship illness, Vessel Sanitation Program (norovirus)",
+      "url": "https://www.cdc.gov/nceh/vsp/pub/Norovirus/Norovirus.htm"
+    }
+  ],
+  "image": {
+    "src": "https://images.unsplash.com/photo-1516495312540-a148643b22d3",
+    "alt": "View along the side of a cruise ship looking out to sea",
+    "credit": "Sheila Jellison",
+    "creditUrl": "https://unsplash.com/@mimaworld"
+  }
+}
