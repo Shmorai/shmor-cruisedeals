@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-02",
+  "updated": "2026-12-02",
+  "slug": "blog/seasickness-on-a-cruise-how-to-prevent-it",
+  "type": "post",
+  "title": "Seasickness on a Cruise: How to Prevent and Ease It",
+  "description": "Worried about seasickness on a cruise? NHS-based tips on staying in the middle of the ship, remedies from the pharmacy and how to choose a calmer itinerary.",
+  "h1": "Seasickness on a cruise: how to prevent and ease it",
+  "eyebrow": "Cruise health · Evergreen guide",
+  "intro": "Modern cruise ships are large and steady, yet plenty of first-time cruisers still worry about feeling queasy. Seasickness is a form of motion sickness, and the NHS has simple, practical advice for preventing it. This guide turns that advice into a plan for your sailing, as of December 2026. It is general information, not medical advice.",
+  "keywords": [
+    "seasickness on a cruise",
+    "cruise seasickness tips",
+    "how to avoid seasickness on a cruise",
+    "motion sickness cruise ship",
+    "seasickness remedies cruise",
+    "best cabin for seasickness",
+    "sea bands cruise",
+    "cruise for people who get seasick",
+    "does everyone get seasick on a cruise"
+  ],
+  "cardText": "NHS-based tips to prevent and ease seasickness on a cruise, from cabin choice to pharmacy remedies.",
+  "sections": [
+    {
+      "h2": "What seasickness feels like",
+      "html": "<p>The NHS describes motion sickness as feeling dizzy, or feeling or being sick, when travelling by car, boat, plane or train. Symptoms include <strong>dizziness, nausea, being sick, headache, feeling cold and pale, and sweating</strong>. If you tend to feel unwell in the back of a car or on a ferry, it is worth planning ahead for a cruise.</p>"
+    },
+    {
+      "h2": "Choose where you stay and sit on board",
+      "html": "<p>The NHS advice for boats is to stay in the <strong>middle of the boat</strong> where motion is reduced. On a cruise, that is a good reason to think about cabin position as well as price. Our guide to <a href=\"/blog/cruise-cabin-types-inside-balcony-suite/\">inside, balcony and suite cabins</a> explains the trade-offs, and a balcony or window can also give you a fixed point to look at.</p><p>The NHS also suggests looking at a fixed point such as the horizon and getting fresh air, for example by opening a window. A balcony cabin or time on an open deck makes both easy.</p>"
+    },
+    {
+      "h2": "Everyday habits that help",
+      "html": "<ul><li><strong>Look at the horizon</strong> rather than reading or watching screens, which the NHS lists as things to avoid.</li><li><strong>Get fresh air</strong> and breathe slowly, with your eyes closed if you need to.</li><li><strong>Go easy on heavy or spicy meals and alcohol</strong> before and during travel, another NHS tip.</li><li><strong>Try ginger</strong> as a tablet, biscuit or tea, as the NHS suggests.</li><li><strong>Distract children</strong> with talking, music or songs. Our <a href=\"/family-cruises/\">family cruises</a> page has more on sailing with kids.</li></ul>"
+    },
+    {
+      "h2": "Remedies and what to ask a pharmacist",
+      "html": "<p>Pharmacies sell preventive remedies including tablets (dissolvable versions exist for children), patches for adults and children over 10, and acupressure bands. The NHS notes that acupressure bands do not work for everyone, and it recommends asking a pharmacist, who can suggest the best option for you or your child.</p><p>Do this <strong>before</strong> you sail, so you can check what suits you and how any medicine fits with others you take. If you have a medical condition or take regular medication, talk to your pharmacist or GP first. Cruise ships have medical centres, but charges can apply, which is one reason to <a href=\"/blog/cruise-travel-insurance-what-to-check/\">check your cruise travel insurance</a>.</p>"
+    },
+    {
+      "h2": "Plan a calmer first cruise",
+      "html": "<p>Nervous first-timers often start with a short sailing so they can see how they feel before committing to a long one. Our <a href=\"/first-time-cruise-guide/\">first-time cruise guide</a> covers what to expect. Ask your cruise line or agent which ports and sea areas your route covers; if you are unsure how you will cope, a shorter sailing is a low-risk way to find out.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you really get seasick on a cruise?",
+      "a": "Some people do and many do not. Sensitivity varies, and motion sickness can affect anyone travelling by boat, car, plane or train, according to the NHS."
+    },
+    {
+      "q": "Where is the best place on a cruise ship if you get seasick?",
+      "a": "The NHS advises staying in the middle of the boat to reduce motion, and looking at a fixed point such as the horizon."
+    },
+    {
+      "q": "What can I take for seasickness?",
+      "a": "Pharmacies sell tablets, patches and acupressure bands. The NHS says to ask a pharmacist which suits you or your child, and notes that bands do not work for everyone."
+    }
+  ],
+  "related": [],
+  "sources": [
+    {
+      "title": "NHS: Motion sickness",
+      "url": "https://www.nhs.uk/conditions/motion-sickness/"
+    }
+  ],
+  "image": {
+    "src": "https://images.unsplash.com/photo-1554254648-2d58a1bc3fd5",
+    "alt": "Cruise ship sailing across the open sea at sunset",
+    "credit": "Alonso Reyes",
+    "creditUrl": "https://unsplash.com/@alonsoreyes"
+  }
+}
