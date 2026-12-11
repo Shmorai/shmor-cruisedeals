@@ -84,5 +84,8 @@
   "updated": "2026-11-23",
   "date": "2026-11-23",
   "slug": "blog/barcelona-cruise-passenger-tax-increase",
-  "type": "post"
+  "type": "post",
+  "related": [
+    "blog/palma-cruise-limits-2027-mallorca-cruise-passengers"
+  ]
 }
