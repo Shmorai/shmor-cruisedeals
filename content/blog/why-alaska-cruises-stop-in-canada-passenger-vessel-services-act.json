@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-14",
+  "updated": "2026-12-14",
+  "slug": "blog/why-alaska-cruises-stop-in-canada-passenger-vessel-services-act",
+  "type": "post",
+  "title": "Why Alaska Cruises Stop in Canada: The PVSA Explained",
+  "description": "Why do Alaska cruises stop in Canada? The US Passenger Vessel Services Act explained in plain English, and what it means for your cruise route.",
+  "h1": "Why do Alaska cruises stop in Canada? The Passenger Vessel Services Act explained",
+  "eyebrow": "Cruise rules · Alaska and beyond",
+  "intro": "Look at almost any Alaska cruise from Seattle and you will see a call in Canada, usually Victoria or Vancouver, on the itinerary. Similar logic explains why some US sailings end up at a foreign port you never planned to visit. The reason is a US law passed in 1886 and now sitting in the US Code as 46 U.S.C. § 55103, commonly called the Passenger Vessel Services Act (PVSA). This guide explains what the statute says and how it shapes the itineraries you compare, as of December 2026. It is general information, not legal advice.",
+  "keywords": [
+    "why do alaska cruises stop in canada",
+    "passenger vessel services act cruise",
+    "pvsa cruise ships explained",
+    "alaska cruise from seattle canada stop",
+    "why do cruises stop in victoria bc",
+    "foreign flagged cruise ship us ports",
+    "cruise ship coastwise laws",
+    "closed loop cruise us port",
+    "alaska cruise itinerary canada port",
+    "us cruise law foreign port"
+  ],
+  "cardText": "The US law behind the Canadian port call on many Alaska cruises, in plain English.",
+  "sections": [
+    {
+      "h2": "What the Passenger Vessel Services Act says",
+      "html": "<p>The rule is in 46 U.S.C. § 55103. In plain terms, it says a vessel <strong>may not transport passengers between ports or places in the United States</strong> to which the coastwise laws apply, either directly or <strong>via a foreign port</strong>, unless it meets two conditions: it must be wholly owned by US citizens for the purpose of the coastwise trade, and it must hold a certificate of documentation with a coastwise endorsement (or be exempt from documentation but otherwise eligible).</p><p>The penalty set out in the same section is <strong>$300 for each passenger transported and landed</strong>. That per-passenger figure is why cruise lines treat the rule as something to plan around rather than test.</p>"
+    },
+    {
+      "h2": "Why most big cruise ships are affected",
+      "html": "<p>Most large cruise ships that sail from US ports are not US-owned and US-endorsed, so they do not meet the two conditions above. The law therefore shapes how those ships can be scheduled between US ports. In practice, cruise lines build itineraries so that passengers are not carried between two US ports in a way the Act forbids, which is the reason you see a Canadian port call on a one-way Alaska trip or on an itinerary that starts and ends in different US cities.</p><p>The statute text itself does not list which routes work, so how a particular itinerary complies is the cruise line's responsibility. Treat the explanation here as background and rely on the line's published itinerary for the facts of your sailing.</p>"
+    },
+    {
+      "h2": "What this means when you choose an Alaska cruise",
+      "html": "<p>On Alaska cruises the Canadian stop can be a short call. It can also be a full day in port, so check the itinerary, not just the headline route, before you book. If you compare <a href=\"/alaska-cruises/\">Alaska cruises</a>, look at:</p><ul><li><strong>Embarkation and disembarkation ports</strong>, and whether they are the same city.</li><li><strong>Any Canadian call</strong>, and how long the ship is there.</li><li><strong>Whether your documents suit the route</strong>: a call in Canada can affect which travel documents you need, so read our guide to <a href=\"/blog/do-you-need-a-passport-for-a-cruise/\">passports for cruises and closed-loop rules</a>.</li></ul><p>Our <a href=\"/blog/juneau-cruise-passenger-limit-alaska-cruises/\">Juneau passenger limit guide</a> covers another thing that can change your day in port.</p>"
+    },
+    {
+      "h2": "Rules can change, so confirm with your cruise line",
+      "html": "<p>US customs and maritime rules apply to individual sailings, and Congress and the courts can amend or reinterpret them. For instance, the statute itself says \"except as otherwise provided in this chapter or chapter 121\", meaning other provisions can create exceptions. Do not assume an itinerary you saw in a previous season will be offered in the same form. Before booking, read the cruise line's itinerary page and booking terms, and ask a travel agent if anything is unclear.</p><p>If you are weighing a first Alaska trip, our <a href=\"/first-time-cruise-guide/\">first-time cruise guide</a> shows what to check, and the <a href=\"/blog/cruise-travel-insurance-what-to-check/\">cruise insurance checklist</a> covers a missed port call.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do cruises from Seattle stop in Canada?",
+      "a": "US law (46 U.S.C. § 55103) restricts which vessels can carry passengers between US ports, directly or via a foreign port. Cruise lines plan itineraries around it, which is why many include a Canadian call."
+    },
+    {
+      "q": "What is the penalty under the Passenger Vessel Services Act?",
+      "a": "The statute sets a penalty of $300 for each passenger transported and landed in violation of the rule."
+    },
+    {
+      "q": "Does the PVSA affect passengers directly?",
+      "a": "The penalty falls on the vessel's carriage of passengers, not on you, but it shapes the itineraries available. Check the itinerary and your documents before you book."
+    }
+  ],
+  "sources": [
+    {
+      "title": "US Code: 46 U.S.C. § 55103, Transportation of passengers",
+      "url": "https://www.law.cornell.edu/uscode/text/46/55103"
+    }
+  ],
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Canada_Place_Cruise_ship_2011.jpg/1920px-Canada_Place_Cruise_ship_2011.jpg",
+    "alt": "A cruise ship berthed beside the Canada Place cruise terminal in Vancouver",
+    "credit": "Pan Pacific / CC BY 2.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Canada_Place_Cruise_ship_2011.jpg"
+  },
+  "related": ["alaska-cruises", "blog/do-you-need-a-passport-for-a-cruise"]
+}
